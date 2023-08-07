@@ -1,7 +1,7 @@
 # Network Connection
 
 ## Ethernet SSH Connection on Windows
-If Wi-Fi is not available, you can still SSH into the robots from a Windows laptop by following these instructions.
+If Wi-Fi is not available, you can still SSH into the robots from a Windows laptop using an ethernet cable by following these instructions.
 
 * search "view network connections"
 * then open the Control panel application "View network connection" 
