@@ -7,6 +7,15 @@ The Husky is powered by two batteries:
 1. SLA (Sealed Lead Acid) battery powers the MCU and the motor drivers
 2. LiFePO4 (Lithium Iron Phosphate) battery powers the rest of the system (including the primary and secondary computers)
 
+# Status Panel
+
+On the rear of the Husky, there is a status panel that includes:
+1. Battery Status (**It is unclear whether this is just the SLA or both batteries**)
+2. Communication Status (COMM)
+3. General Error Status: red means the Husky will not drive due to engaged E-STOP, low battery, or other error
+4. Emergency Stop Status: red means that one of the E-STOP functions is engaged, preventing robot motion
+5. Charge Indicator
+
 
 # Emergency Stop System
 
