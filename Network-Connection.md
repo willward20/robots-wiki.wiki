@@ -1,5 +1,3 @@
-# Network Connection
-
 ## SSH using Base Station Radio
 You can SSH into all of the robots wirelessly using the yellow base station. 
 1. Locate the gray base station antenna and screw it on to the outside of the base station. 
