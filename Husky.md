@@ -4,6 +4,7 @@
 * [LiFePO4 battery data sheet](https://www.relionbattery.com/products/lithium/insight-gc2-24v)
 * [LiFePO4 charger manual](https://8002792.fs1.hubspotusercontent-na1.net/hubfs/8002792/Manuals/Delta-Q_Technologies_IC-Series_Manual_710-0254Rev1.pdf)
 * [LiFePO4 error support](https://support.delta-q.com/hc/en-us/articles/360044018472-IC-RC-ICL-Series-Faults-and-Error-Codes)
+* [Charging the SLA](https://youtu.be/wA8UTF0mKBY?t=689)
 
 # Batteries
 
@@ -15,13 +16,17 @@ The Husky is powered by two batteries:
 
 
 ### **Location and Accessibility**
-**SLA:** located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open the panel. Inside, the SLA battery is removable by unplugging it from the MCU. 
+**SLA:** located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open the panel. Inside, the SLA battery is removable by unplugging it from the MCU. (Demonstrated in [this video](https://www.youtube.com/watch?v=H6lcvtpEYzs&t=301s))
 
 **LiFePO4:** located inside the robot and is NEITHER accessible nor removable. **Note: we need to verify its exact location.**
 
 
 ### **Charging**
-The SLA battery may be charged internally while it is plugged in to the MCU. (It is currently unclear if the SLA battery can be charged externally.) FIRST, connect the charger to the charging port labeled **"Lead Acid"** on the robot, and then connect the charger to an AC wall outlet. 
+The SLA battery has TWO methods of charging: internal and external. Clearpath provided two Mean Well GC120A24-AD1 chargers, one for external charging (red and black port connector) and one for internal charging while the SLA is connected to the MCU (custom grey port connector labeled "LEAD ACID"). Instructions for both methods are given below, but external charging is highly recommended for safety. 
+1. **Internal Charging:** Locate the Mean Well GC120A24-AD1 charger with a customized battery connector (large grey piece labeled "LEAD ACID"). While the SLA is internally connected to the MCU, connect the charger to the port on the rear of the Husky labeled "LEAD ACID". 
+2. **External Charging:** Locate the Mean Well GC120A24-AD1 charger with a red and black Anderson connector. Remove the SLA battery from the MCU and pull it out of the battery bay. Connect the charger to the battery, and then connect the charger to an AC outlet. (Demonstrated in [this video](https://youtu.be/wA8UTF0mKBY?t=689)).
+
+***
 
 The LiFePO4 must be charged internally, using the IC series charger provided by Clearpath ([user manual](https://8002792.fs1.hubspotusercontent-na1.net/hubfs/8002792/Manuals/Delta-Q_Technologies_IC-Series_Manual_710-0254Rev1.pdf)). FIRST, follow [these instructions](https://support.delta-q.com/hc/en-us/articles/360016475772-Changing-Algorithms-on-IC-Series-Chargers) to ensure that the charging mode is set to **P269**, according to the [this mode guide](https://support.delta-q.com/hc/en-us/articles/14188856858893-Choosing-an-Algorithm-for-a-Lithium-Battery) and correspondence with Clearpath support. Next, connect the plastic end connector labeled "LITHIUM" into the corresponding charging port on the rear of the Husky. When the battery indicator on the charger is filled and solid green, the battery is finished charging. **ALWAYS unplug the charger from the AC outlet BEFORE
 unplugging the charger from the battery!**
@@ -35,8 +40,8 @@ unplugging the charger from the battery!**
 
 # Status Panel
 
-On the rear of the Husky, there is a status panel that includes:
-1. Battery Status (**It is unclear whether this is just the SLA or both batteries**)
+On the rear of the Husky, there is a [status panel](https://docs.clearpathrobotics.com/docs/ros1noetic/robots/outdoor_robots/husky/user_manual_husky/#status-panel) that includes:
+1. Battery Status (**This ONLY monitors the SLA**)
 2. Communication Status (COMM)
 3. General Error Status: red means the Husky will not drive due to engaged E-STOP, low battery, or other error
 4. Emergency Stop Status: red means that one of the E-STOP functions is engaged, preventing robot motion
