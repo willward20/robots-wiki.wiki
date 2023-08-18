@@ -8,16 +8,16 @@
 # Batteries
 
 The Husky is powered by two batteries:
-* **Sealed Lead Acid** (SLA) battery powers the MCU and the motor drivers
-* **Lithium Iron Phosphate** (LiFePO4) battery powers the rest of the system (including the primary and secondary computers)
+* **Sealed Lead Acid (SLA)** battery powers the MCU and the motor drivers
+* **Lithium Iron Phosphate (LiFePO4)** battery powers the rest of the system (including the primary and secondary computers)
     * ReLiON 24V060-GC2 [data sheet](https://www.relionbattery.com/products/lithium/insight-gc2-24v)
     * from the [InSight Series](https://www.relionbattery.com/insight)
 
 
 ### **Location and Accessibility**
-The SLA battery is located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open the panel. Inside, the SLA battery is removable by unplugging it from the MCU. 
+**SLA:** located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open the panel. Inside, the SLA battery is removable by unplugging it from the MCU. 
 
-The LiFePO4 battery is currently embedded inside the robot and is NOT accessible for removal. **Note: we need to verify its exact location.**
+**LiFePO4:** located inside the robot and is NEITHER accessible nor removable. **Note: we need to verify its exact location.**
 
 
 ### **Charging**
