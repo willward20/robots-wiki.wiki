@@ -3,15 +3,29 @@ The information provided in this wiki page comes from the [Husky User Manual](ht
 # Batteries
 
 The Husky is powered by two batteries:
+* **Sealed Lead Acid** (SLA) battery powers the MCU and the motor drivers
+* **Lithium Iron Phosphate** (LiFePO4) battery powers the rest of the system (including the primary and secondary computers)
+    * ReLiON 24V060-GC2 [data sheet](https://www.relionbattery.com/products/lithium/insight-gc2-24v)
+    * from the [InSight Series](https://www.relionbattery.com/insight)
 
-1. SLA (Sealed Lead Acid) battery powers the MCU and the motor drivers
-2. LiFePO4 (Lithium Iron Phosphate) battery powers the rest of the system (including the primary and secondary computers)
 
-The SLA battery is located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open it. Inside, the SLA battery is plugged into the MCU. You can remove the SLA battery completely from the robot by unplugging it from the MCU and pulling it out by the foam handle. 
+### **Location and Accessibility**
+The SLA battery is located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open the panel. Inside, the SLA battery is removable by unplugging it from the MCU. 
 
-The SLA battery can be charged internally while it is plugged in to the MCU by connecting the charging cable to the external charge port and plugging the charger into a wall outlet. **(Unsure if this is safe, however).** It is unclear if the SLA battery can be charged externally. **Need to investigate the chargers that came with the Husky first.**
+The LiFePO4 battery is currently embedded inside the robot and is NOT accessible for removal. **Note: we need to verify its exact location.**
 
-The LiFePO4 battery, on the other hand, is embedded inside the robot itself. **NEED TO VERIFY ITS EXACT LOCATION!!** It also has an external charging port on the rear of the robot for charging the battery while it is inside the robot. **But this may be unsafe. It has not been tested yet.**
+
+### **Charging**
+The SLA battery may be charged internally while it is plugged in to the MCU. (It is currently unclear if the SLA battery can be charged externally.) FIRST, connect the charger to the charging port labeled **"Lead Acid"** on the robot, and then connect the charger to an AC wall outlet. 
+
+The LiFePO4 must be charged internally, using the IC series charger provided by Clearpath ([user manual](https://8002792.fs1.hubspotusercontent-na1.net/hubfs/8002792/Manuals/Delta-Q_Technologies_IC-Series_Manual_710-0254Rev1.pdf)). FIRST, follow [these instructions](https://support.delta-q.com/hc/en-us/articles/360016475772-Changing-Algorithms-on-IC-Series-Chargers) to ensure that the charging mode is set to **P269**, according to the [this mode guide](https://support.delta-q.com/hc/en-us/articles/14188856858893-Choosing-an-Algorithm-for-a-Lithium-Battery) and correspondence with Clearpath support. Next, connect the plastic end connector labeled "LITHIUM" into the corresponding charging port on the rear of the Husky. When the battery indicator on the charger is filled and solid green, the battery is finished charging. **ALWAYS unplug the charger from the AC outlet BEFORE
+unplugging the charger from the battery!**
+
+> Note that the LiFePO4 charger's user manual warns that a battery management system (BMS) MUST be used to ensure charging safety. According to the ReLiON InSight series website, a BMS is already installed inside the battery. 
+
+> _**Finally, note that if an error message flashes on the charger's display, reference [this support page](https://support.delta-q.com/hc/en-us/articles/360044018472-IC-RC-ICL-Series-Faults-and-Error-Codes) to decipher the error code.**_
+
+
 
 
 # Status Panel
