@@ -7,6 +7,13 @@ The Husky is powered by two batteries:
 1. SLA (Sealed Lead Acid) battery powers the MCU and the motor drivers
 2. LiFePO4 (Lithium Iron Phosphate) battery powers the rest of the system (including the primary and secondary computers)
 
+The SLA battery is located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open it. Inside, the SLA battery is plugged into the MCU. You can remove the SLA battery completely from the robot by unplugging it from the MCU and pulling it out by the foam handle. 
+
+The SLA battery can be charged internally while it is plugged in to the MCU by connecting the charging cable to the external charge port and plugging the charger into a wall outlet. **(Unsure if this is safe, however).** It is unclear if the SLA battery can be charged externally. **Need to investigate the chargers that came with the Husky first.**
+
+The LiFePO4 battery, on the other hand, is embedded inside the robot itself. **NEED TO VERIFY ITS EXACT LOCATION!!** It also has an external charging port on the rear of the robot for charging the battery while it is inside the robot. **But this may be unsafe. It has not been tested yet.**
+
+
 # Status Panel
 
 On the rear of the Husky, there is a status panel that includes:
@@ -36,12 +43,3 @@ First, open the SLA panel on the rear of the robot (press the two black buttons 
 
 To power on the primary and secondary computers, turn the black knob on the rear of the husky from "OFF" to "ON". This connects the LiFePO4 battery to the rest of the system, including the computers. On each side of the Husky, the silver, circular switches should light up blue. Note that to turn on the computers, you do not need to press the silver switches before or after turning the black knob. They will turn on automatically when the knob is turned to "ON". Pressing the silver switches next to the primary and secondary computers AFTER they have been turned on will shut them off.
 
-
-
-# Charging the Batteries
-
-The SLA battery is located at the rear of the Husky behind a removable panel. Press the two two black buttons on the panel to open it. Inside, the SLA battery is plugged into the MCU. You can remove the SLA battery completely from the robot by unplugging it from the MCU and pulling it out by the foam handle. 
-
-The SLA battery can be charged internally while it is plugged in to the MCU by connecting the charging cable to the external charge port and plugging the charger into a wall outlet. **(Unsure if this is safe, however).** It is unclear if the SLA battery can be charged externally. **Need to investigate the chargers that came with the Husky first.**
-
-The LiFePO4 battery, on the other hand, is embedded inside the robot itself. **NEED TO VERIFY ITS EXACT LOCATION!!** It also has an external charging port on the rear of the robot for charging the battery while it is inside the robot. **But this may be unsafe. It has not been tested yet.**
