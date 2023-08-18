@@ -1,4 +1,9 @@
-The information provided in this wiki page comes from the [Husky User Manual](https://docs.clearpathrobotics.com/docs/ros1noetic/robots/outdoor_robots/husky/user_manual_husky/), the [Quick Start Guide]() provided for our customized robot, user observations, and correspondence with Clearpath Support. 
+# Quick Links
+* [Husky User Manual (ROS 1)](https://docs.clearpathrobotics.com/docs/ros1noetic/robots/outdoor_robots/husky/user_manual_husky/) (much of Husky hardware/software info in this page come from this manual)
+* [Husky Quick Start Guide]() (provided by Clearpath for our customized robot)
+* [LiFePO4 battery data sheet](https://www.relionbattery.com/products/lithium/insight-gc2-24v)
+* [LiFePO4 charger manual](https://8002792.fs1.hubspotusercontent-na1.net/hubfs/8002792/Manuals/Delta-Q_Technologies_IC-Series_Manual_710-0254Rev1.pdf)
+* [LiFePO4 error support](https://support.delta-q.com/hc/en-us/articles/360044018472-IC-RC-ICL-Series-Faults-and-Error-Codes)
 
 # Batteries
 
