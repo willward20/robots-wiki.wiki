@@ -34,6 +34,19 @@ If Wi-Fi is not available, you can still SSH into the robots from a Windows lapt
 * click "close"
 
 ## Connecting to the ROS Network
-In order to view images from each robot's camera and visualize data graphically, you will need to connect to the robots through the ROS network. After installing ROS on your remote computer, you need to add the IP address and hostname of each of the robot's computers to your laptop's `/etc/hosts` file. The end product should like this (CPU IP addresses and hostnames can be found in the quick start guides for each robot): 
+In order to view images from each robot's camera and visualize data graphically, you will need to connect to the robots through the ROS network. After installing ROS on your remote computer, you need to add the IP address and hostname of each of the robot's computers to your laptop's `/etc/hosts` file. 
+
+**NOTE:** This means that you must add the IP/Hostname for both the **primary** and **secondary** CPU's onboard the Husky. Camera and LiDAR publishing nodes are hosted by the secondary CPU, so you need the secondary CPU to be added to the hosts file in order to receive those messages on your remote laptop.
+
+The end product should like this (CPU IP addresses and hostnames can be found in the quick start guides for each robot): 
+
+<img src="https://github.com/willward20/robots-wiki/assets/84404674/4c052427-f977-43ac-a2af-1429de4b5c39" width=600>
+
+Next, you need to set your laptop's ROS "master" environment variable equal to the hostname of the robot you want to receive data from. For each robot, this looks like:
+* Jackal 1: `export ROS_MASTER_URI=http://Hostname-Jackal-1:11311`
+* Jackal 2: `export ROS_MASTER_URI=http://Hostname-Jackal-2:11311`
+* Husky: `export ROS_MASTER_URI=http://Hostname-Husky-pri:11311`
+
+**NOTE:** Even though both of the Husky's CPU's are hosting ROS nodes, you only set the ROS_MASTER_URI to the primary computer. As long as you have both CPUs in your host file, you will be able to access topics published by both computers. Once you've set the ROS_MASTER_URI variable, you can check that you're receiving messages from both computers using `rostopic list --host`. This will list all of the current rostopics and divide them by host computer. 
 
 
