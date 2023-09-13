@@ -33,4 +33,7 @@ If Wi-Fi is not available, you can still SSH into the robots from a Windows lapt
 * click "OK"
 * click "close"
 
+## Connecting to the ROS Network
+In order to view images from each robot's camera and visualize data graphically, you will need to connect to the robots through the ROS network. After installing ROS on your remote computer, you need to add the IP address and hostname of each of the robot's computers to your laptop's `/etc/hosts` file. The end product should like this (CPU IP addresses and hostnames can be found in the quick start guides for each robot): 
+
 
