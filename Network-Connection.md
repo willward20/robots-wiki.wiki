@@ -49,4 +49,5 @@ Next, you need to set your laptop's ROS "master" environment variable equal to t
 
 **NOTE:** Even though both of the Husky's CPU's are hosting ROS nodes, you only set the ROS_MASTER_URI to the primary computer. As long as you have both CPUs in your host file, you will be able to access topics published by both computers. Once you've set the ROS_MASTER_URI variable, you can check that you're receiving messages from both computers using `rostopic list --host`. This will list all of the current rostopics and divide them by host computer. 
 
-
+## HDMI Connection
+In the event that you are unable to log in to the robots remotely, you can connect an external monitor directly to each robot's CPU(s) and log in to a terminal. If a terminal login prompt does not automatically appear after the robot turns on (and instead you just see a blank screen with a blinking cursor in the top left corner of the screen), press CTRL-ALT-F2. After a few seconds, the login screen should appear. If not, just keep pressing CTRL-ALT-F2 repeatedly until the login prompt pops up. 
